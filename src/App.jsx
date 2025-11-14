@@ -13,7 +13,7 @@ function App() {
   return (
     <div className="App">
       <Header/>  
-      
+      {/* Routes started */}
         <Routes>
 
         <Route path='/' element={<Home/>}/>
@@ -22,10 +22,9 @@ function App() {
         <Route path="/gallery" element={<Gallery/>}/>
         <Route path="/vgallery" element={<VGallery/>}/>
 
- 
   
       </Routes>
-      
+      {/* Routes ended */}
       <Footer/>  
        
     </div>
