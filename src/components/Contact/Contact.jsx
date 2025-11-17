@@ -1,9 +1,12 @@
 import React from 'react'
+import CommonHeadingProps from '../CommonHeadingProps/CommonHeadingProps'
 
 const Contact = () => {
   return (
     <div>
           {/* contact form start */}
+
+          <CommonHeadingProps name="ACC Contact"/>
           <div className='flex p-5 justify-center'>
               <div>
                   <img src="https://plus.unsplash.com/premium_photo-1684761875683-b66e09ad44c2?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGNvbnRhY3R8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600" alt="contact" width="300px" />

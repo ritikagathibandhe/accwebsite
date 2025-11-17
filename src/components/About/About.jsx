@@ -1,7 +1,11 @@
+import CommonHeadingProps from "../CommonHeadingProps/CommonHeadingProps";
+
 const About= ()=>{
     
     return(
+      
       <div className="p-3">
+        <CommonHeadingProps name="ACC About"/>
         <div className="flex bg-slate-400 ">
 
           <div>

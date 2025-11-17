@@ -1,3 +1,4 @@
+import CommonHeadingProps from '../CommonHeadingProps/CommonHeadingProps';
 import './Home.css'
 const Home=()=>{
     
@@ -10,6 +11,8 @@ return(
     {/* hero section end */}
     
     {/* card section start */}
+
+    <CommonHeadingProps name="ACC Full Stack"/>
     <div className="flex cardsec">
 
     {/*card 1 start */}
